@@ -1,0 +1,203 @@
+@font-face{font-family:Nunito;src:url(fonts/nunito-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-900.woff2) format("woff2");font-weight:900;font-display:swap}
+
+:root {
+  --ink: #1c1b24;
+  --paper: #fcfaf5;
+  --text: var(--ink);
+  --line: #dedcd5;
+  --muted: #65636a;
+}
+.dark {
+  color-scheme: dark;
+  --paper: #1d1c25;
+  --text: #fcfaf5;
+  --line: #45444b;
+  --muted: #c1bdc6;
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--text);
+  font: 600 16px/1.46 Nunito, sans-serif;
+}
+a { text-decoration: none; color: inherit }
+button {
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 800;
+  padding: 0;
+  cursor: pointer;
+  min-height: 40px;
+  min-width: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+button:hover { color: #e55027 }
+:focus-visible { outline: 3px solid #3374fb; outline-offset: 4px }
+svg {
+  width: 22px;
+  height: 22px;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.symbols { position: absolute; width: 0; height: 0 }
+.wrap { width: min(1160px, 90%); margin-inline: auto }
+header { border-bottom: 1px solid var(--line) }
+.bar, .toolbar, .brand, .actions, .layout, .cta { display: flex; align-items: center }
+.bar, .toolbar { justify-content: space-between }
+.bar { min-height: 84px }
+.brand { font-size: 30px; font-weight: 900; letter-spacing: -.055em; gap: 10px }
+.actions { gap: 26px }
+#theme, dialog button { border: 1.5px solid var(--line); width: 42px; height: 42px }
+.toolbar { padding: clamp(26px, 5vh, 60px) 0 clamp(20px, 3.6vh, 40px) }
+h1, h2, p { margin: 0 }
+h1, h2 { font-weight: 900; line-height: 1.1; letter-spacing: -.045em }
+h1 { font-size: clamp(42px, 4.7vw, 64px); position: relative }
+h1 svg {
+  color: #ff6539;
+  width: .63em;
+  height: .63em;
+  stroke-width: 5;
+  position: absolute;
+  top: -.06em;
+  left: 100%;
+}
+.layout { border-radius: 15px; border: 1.5px solid var(--line); padding: 4px; gap: 3px }
+.layout button { border-radius: 11px }
+.layout button[aria-pressed=true] { color: var(--paper); background: var(--text) }
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 1.9vw, 26px);
+}
+.card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  padding: clamp(22px, 2.45vw, 34px);
+  min-height: clamp(249px, 20.7vw, 286px);
+  gap: 25px;
+  border-radius: 25px;
+  color: var(--ink);
+  background: var(--tint);
+  border: 2px solid var(--ink);
+  box-shadow: 3px 4px 0 var(--ink);
+}
+.dark .card { border-color: #111019; box-shadow: 3px 4px #111019 }
+.couch { --tint: #ffdc72 }
+.mic { --tint: #ffbace }
+.box { --tint: #9de6cb }
+.api { --tint: #babaff }
+.copy { width: 55% }
+h2 { font-size: clamp(23px, 2.45vw, 32px); text-wrap: balance }
+@media (min-width: 961px) {
+  .projects:not(.list) .api h2 { font-size: min(2.15vw, 28px) }
+}
+.card p { font-size: clamp(16px, 1.26vw, 18px); margin-top: 12px; max-width: 26ch; line-height: 1.4; text-wrap: pretty }
+.card img {
+  pointer-events: none;
+  position: absolute;
+  right: 1%;
+  width: 46%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: -1;
+}
+.cta {
+  font-size: 15px;
+  font-weight: 800;
+  gap: 13px;
+  padding: 12px 19px;
+  border-radius: 30px;
+  background: var(--ink);
+  color: #fff;
+}
+.cta svg { width: 17px; height: 17px; stroke-width: 2.6 }
+.ocr-links { display: flex; align-items: center; gap: clamp(12px, 1.4vw, 20px) }
+.ocr-links .cta::after { content: ""; position: absolute; inset: 0 }
+.docs {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 40px;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.docs svg { width: 15px; height: 15px }
+footer { color: var(--muted); font-size: 14px; padding-block: 36px; text-align: center }
+dialog { background: var(--paper); color: var(--text); border-radius: 24px; padding: 30px; width: min(440px,90%); border: 2px solid; box-shadow: 4px 4px }
+dialog::backdrop { background: #14122199 }
+dialog form { float: right }
+dialog h2, dialog p { margin-top: 16px }
+.list { grid-template-columns: 1fr; gap: 16px }
+.list .card { flex-direction: row; align-items: center; padding: 14px 28px; min-height: 0; gap: 24px }
+.list img { position: static; transform: none; width: 110px }
+.list .copy { flex: 1 }
+.list h2 { font-size: 26px }
+.list p { max-width: 55ch; font-size: 16px; margin-top: 6px }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card, .card img, .brand img, .cta svg { transition: transform .22s ease }
+  .card:hover { transform: translateY(-3px) }
+  .projects:not(.list) img { transform-origin: center }
+  .projects:not(.list) .card:hover img { transform: translateY(-51%) rotate(-4deg) scale(1.04) }
+  .brand:hover img { transform: rotate(22deg) }
+  .card:hover .cta svg { transform: translate(2px,-2px) }
+}
+@media (max-width: 960px) {
+  .wrap { max-width: 680px }
+  .projects { grid-template-columns: 1fr }
+  .card { min-height: 240px; padding: 26px }
+  .card img { max-width: 248px; right: 3% }
+  h2 { font-size: 30px }
+  .list .card { gap: 15px; padding: 18px }
+  .list img { width: 86px }
+}
+@media (max-width: 610px) {
+  .bar { min-height: 70px }
+  .brand { font-size: 24px; gap: 7px }
+  .brand img { width: 33px; height: 33px }
+  .actions { gap: 16px }
+  .toolbar { padding: 26px 0 22px }
+  .layout { padding: 3px }
+  .card { padding: 21px; min-height: 225px; gap: 20px; border-radius: 20px }
+  .copy { width: 59% }
+  h2 { font-size: clamp(24px, 5.3vw, 30px) }
+  .card p { font-size: 15px; margin-top: 9px }
+  .card img { width: 43%; right: 0 }
+  .cta { font-size: 14px; padding: 10px 15px; gap: 9px }
+  .list img, .list .cta svg { display: none }
+  .list .card { display: block }
+  .list .copy { width: 100% }
+  .list h2 { font-size: 23px }
+  .list .cta { background: none; color: var(--ink); padding: 0; margin-top: 10px; text-decoration: underline }
+  .list .ocr-links { margin-top: 10px }
+  .list .ocr-links .cta { margin-top: 0 }
+  .docs { font-size: 14px }
+  .list .docs svg { display: none }
+}
+@media (max-width: 500px) {
+  .projects:not(.list) .api img { top: 42% }
+}
+@media (max-width: 370px) {
+  .card { padding: 16px }
+  .card img { width: 40% }
+  .copy { width: 62% }
+  .actions { gap: 10px }
+  h1 { font-size: 36px }
+}

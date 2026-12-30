@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260">
+<ellipse fill="#7676c7" opacity=".47" cx="143" cy="231" rx="90" ry="8"/>
+<g stroke="#1c1b24" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+  <path d="M41 78V46q0-9 9-9h29m127 0h27q9 0 9 9v32M41 175v28q0 9 9 9h29m127 0h27q9 0 9-9v-28" stroke-width="6" fill="none"/>
+  <g transform="rotate(-9 138 123)">
+    <rect x="77" y="39" width="134" height="178" rx="16" fill="#7460ca"/>
+    <rect x="71" y="33" width="134" height="178" rx="16" fill="#fffdf0"/>
+    <rect x="84" y="46" width="108" height="92" rx="9" fill="#95deeb" stroke-width="3"/>
+    <path d="m87 84 34-36h22L87 105Zm0 32 65-68h10l-75 79Z" fill="#baf1ef" stroke="none"/>
+    <g transform="rotate(24 138 91)">
+      <circle cx="138" cy="91" r="33" fill="#fffef3"/>
+      <path d="M105 91a33 33 0 0 1 66 0Z" fill="#ff6053"/>
+      <path d="M124 119c21 3 39-23 32-53 28 20 7 70-32 53" opacity=".2" fill="#2f275d" stroke="none"/>
+      <path d="M115 80q4-8 11-10" fill="none" stroke="#fff5ed" stroke-width="4"/>
+      <path d="M106 90q32 7 64 0" stroke-width="7" fill="none"/>
+      <circle cx="138" cy="93" r="11" fill="#fffef6" stroke-width="4"/>
+    </g>
+    <path d="M89 154h47m-47 15h64m-64 15h32" fill="none" stroke-width="6"/>
+    <path d="M151 154h22" stroke="#ff704e" stroke-width="6"/>
+  </g>
+  <!-- Scan line -->
+  <path fill="#77ffd7" opacity=".38" stroke="none" d="M48 75h184v51H48Z"/>
+  <rect x="23" y="120" width="235" height="11" rx="5.5" stroke-width="3.5" fill="#79ffb5"/>
+  <path d="M33 124h107" stroke="#faffde" stroke-width="2"/>
+  <g transform="rotate(9 197 181)">
+    <rect x="153" y="158" width="87" height="55" rx="12" fill="#1c1b24"/>
+    <rect x="152" y="153" width="87" height="55" rx="12" fill="#ffdb63"/>
+    <path d="m177 171-11 10 11 9m35-19 11 10-11 9m-12-24-10 29" fill="none" stroke-width="5"/>
+  </g>
+  <path fill="#fffdf0" stroke-width="3.3" d="M49 138q2 15 14 18-12 2-14 18-2-16-14-18 12-3 14-18ZM221 50q2 15 14 18-12 2-14 18-2-16-14-18 12-3 14-18Z"/>
+</g></svg>

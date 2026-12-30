@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mylis.net — Projects</title>
+  <meta name="description" content="Play Couch Party, sing with Mic Drop, organize your collection in PokeMMO Box or try PokeMMO Screenshot Exporter.">
+  <link rel="icon" href="art/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./index.html"><img src="art/mark.svg" width="40" height="40" alt="">mylis.net</a>
+      <div class="actions">
+        <button id="about" aria-haspopup="dialog">About</button>
+        <button id="theme" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+          <svg aria-hidden="true"><use href="#moon"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="toolbar">
+      <h1>Projects<svg aria-hidden="true" viewBox="0 0 38 38"><path d="m6 19 4-14m5 18L29 9m-9 23 14-4"/></svg></h1>
+      <div class="layout" role="group" aria-label="Project layout">
+        <button aria-pressed="true" aria-label="Grid view" title="Grid view" data-layout="grid">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </button>
+        <button aria-pressed="false" aria-label="List view" title="List view" data-layout="list">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="projects">
+      <a class="card couch" href="https://tv.mylis.net/">
+        <img src="art/couch.svg" alt="">
+        <div class="copy">
+          <h2>Couch Party</h2>
+          <p>Turn your TV into a party arcade. Everyone plays along on their phone.</p>
+        </div>
+        <span class="cta">Play now <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </a>
+      <a class="card mic" href="https://karaoke.mylis.net/">
+        <img src="art/mic.svg" alt="">
+        <div class="copy">
+          <h2>Mic Drop</h2>
+          <p>Host a karaoke night. Queue songs from your phone and sing along on the big screen.</p>
+        </div>
+        <span class="cta">Start singing <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </a>
+      <a class="card box" href="https://box.mylis.net/">
+        <img src="art/box.svg" alt="">
+        <div class="copy">
+          <h2>PokeMMO Box</h2>
+          <p>Import, tag and organize your PokeMMO collection in one place.</p>
+        </div>
+        <span class="cta">Open Box <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </a>
+      <article class="card api">
+        <img src="art/ocr.svg" alt="">
+        <div class="copy">
+          <h2>PokeMMO Screenshot Exporter</h2>
+          <p>Extract Pokémon stats and inventory data from screenshots and videos.</p>
+        </div>
+        <div class="ocr-links">
+          <a class="cta" href="https://mylis.github.io/pokemmo_ocr/" aria-label="Open PokeMMO Screenshot Exporter">Open app <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="docs" href="https://api.mylis.net/docs" aria-label="PokeMMO Screenshot Exporter API docs">API docs <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap">© mylis.net</footer>
+  <dialog aria-labelledby="about-title">
+    <form method="dialog"><button aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form>
+    <img src="art/mark.svg" width="42" height="42" alt="">
+    <h2 id="about-title">About mylis.net</h2>
+    <p>These are four independent projects for game nights, karaoke and Pokémon collecting.</p>
+    <p>For Couch Party and Mic Drop, open the project on a TV or computer and scan the room’s QR code with your phone. Use PokeMMO Screenshot Exporter to extract Pokémon data from screenshots and videos, then organize your collection in PokeMMO Box.</p>
+  </dialog>
+</body>
+</html>
