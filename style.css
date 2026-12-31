@@ -117,6 +117,9 @@ h2 { font-size: clamp(23px, 2.45vw, 32px); text-wrap: balance }
   z-index: -1;
 }
 .cta {
+  width: 11em;
+  flex-shrink: 0;
+  justify-content: space-between;
   font-size: 15px;
   font-weight: 800;
   gap: 13px;
@@ -126,30 +129,17 @@ h2 { font-size: clamp(23px, 2.45vw, 32px); text-wrap: balance }
   color: #fff;
 }
 .cta svg { width: 17px; height: 17px; stroke-width: 2.6 }
-.ocr-links { display: flex; align-items: center; gap: clamp(12px, 1.4vw, 20px) }
-.ocr-links .cta::after { content: ""; position: absolute; inset: 0 }
-.docs {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  min-height: 40px;
-  font-size: 15px;
-  font-weight: 800;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.docs svg { width: 15px; height: 15px }
 footer {
   display: flex;
+  align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 8px 20px;
+  gap: 8px 10px;
   color: var(--muted);
   font-size: 14px;
   padding-block: 36px;
 }
-footer a { font-weight: 800; text-decoration: underline; text-underline-offset: 3px }
+footer a { font-weight: 800 }
 footer a:hover { color: var(--text) }
 dialog { background: var(--paper); color: var(--text); border-radius: 24px; padding: 30px; width: min(440px,90%); border: 2px solid; box-shadow: 4px 4px }
 dialog::backdrop { background: #14122199 }
@@ -191,15 +181,11 @@ dialog h2, dialog p { margin-top: 16px }
   .card p { font-size: 15px; margin-top: 9px }
   .card img { width: 43%; right: 0 }
   .cta { font-size: 14px; padding: 10px 15px; gap: 9px }
-  .list img, .list .cta svg { display: none }
+  .list img { display: none }
   .list .card { display: block }
   .list .copy { width: 100% }
   .list h2 { font-size: 23px }
-  .list .cta { background: none; color: var(--ink); padding: 0; margin-top: 10px; text-decoration: underline }
-  .list .ocr-links { margin-top: 10px }
-  .list .ocr-links .cta { margin-top: 0 }
-  .docs { font-size: 14px }
-  .list .docs svg { display: none }
+  .list .cta { margin-top: 10px }
 }
 @media (max-width: 500px) {
   .projects:not(.list) .api img { top: 42% }
