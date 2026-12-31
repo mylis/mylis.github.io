@@ -140,7 +140,17 @@ h2 { font-size: clamp(23px, 2.45vw, 32px); text-wrap: balance }
   text-underline-offset: 3px;
 }
 .docs svg { width: 15px; height: 15px }
-footer { color: var(--muted); font-size: 14px; padding-block: 36px; text-align: center }
+footer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  color: var(--muted);
+  font-size: 14px;
+  padding-block: 36px;
+}
+footer a { font-weight: 800; text-decoration: underline; text-underline-offset: 3px }
+footer a:hover { color: var(--text) }
 dialog { background: var(--paper); color: var(--text); border-radius: 24px; padding: 30px; width: min(440px,90%); border: 2px solid; box-shadow: 4px 4px }
 dialog::backdrop { background: #14122199 }
 dialog form { float: right }
